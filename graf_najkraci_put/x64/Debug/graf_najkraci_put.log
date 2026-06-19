@@ -1,0 +1,17 @@
+﻿  Source.c
+C:\Users\doki\Desktop\graf_najkraci_put\graf_najkraci_put\Source.c(143,10): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\doki\Desktop\graf_najkraci_put\graf_najkraci_put\Source.c(235,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\doki\Desktop\graf_najkraci_put\graf_najkraci_put\Source.c(246,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\doki\Desktop\graf_najkraci_put\graf_najkraci_put\Source.c(273,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\doki\Desktop\graf_najkraci_put\graf_najkraci_put\Source.c(284,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\doki\Desktop\graf_najkraci_put\graf_najkraci_put\Source.c(429,13): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\doki\Desktop\graf_najkraci_put\graf_najkraci_put\Source.c(408,12): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\doki\Desktop\graf_najkraci_put\graf_najkraci_put\Source.c(616,8): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\doki\Desktop\graf_najkraci_put\graf_najkraci_put\Source.c(644,14): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\doki\Desktop\graf_najkraci_put\graf_najkraci_put\Source.c(733,14): warning C4013: 'time' undefined; assuming extern returning int
+C:\Users\doki\Desktop\graf_najkraci_put\graf_najkraci_put\Source.c(834,10): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\doki\Desktop\graf_najkraci_put\graf_najkraci_put\Source.c(837,10): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\doki\Desktop\graf_najkraci_put\graf_najkraci_put\Source.c(852,10): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\doki\Desktop\graf_najkraci_put\graf_najkraci_put\Source.c(855,10): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\doki\Desktop\graf_najkraci_put\graf_najkraci_put\Source.c(818,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  graf_najkraci_put.vcxproj -> C:\Users\doki\Desktop\graf_najkraci_put\x64\Debug\graf_najkraci_put.exe
